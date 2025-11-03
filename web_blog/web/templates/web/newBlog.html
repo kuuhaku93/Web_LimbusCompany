@@ -1,0 +1,24 @@
+{% extends 'web/index.html' %}
+{% load static %}
+{% block content %}
+  <div class="post-form">
+    <h2>Đăng bài viết mới</h2>
+    <form method="post">
+      {% csrf_token %}
+      <div class="form-group">
+        <label for="Title">Tiêu đề bài viết:</label>
+        {{f.Title}}
+      </div>
+      <div class="form-group">
+        <label for="Caption">Phụ đề:</label>
+        {{f.Caption}}
+      </div>
+      <div class="form-group">
+        <label for="Content">Nội dung:</label>
+        {{f.Content}}
+      </div>
+      <button type="submit" class="submit-btn">Đăng bài</button>
+    </form>
+  </div>
+
+{% endblock %}

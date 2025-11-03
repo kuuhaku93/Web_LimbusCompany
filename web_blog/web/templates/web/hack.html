@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Máy tính bị chiếm quyền kiểm soát</title>
+  <style>
+    body {
+      background-color: black;
+      color: red;
+      font-family: 'Courier New', Courier, monospace;
+      text-align: center;
+      padding-top: 100px;
+      animation: flicker 1s infinite;
+    }
+
+    h1 {
+      font-size: 3em;
+      text-shadow: 0 0 10px red;
+    }
+
+    p {
+      font-size: 1.5em;
+      margin-top: 30px;
+    }
+
+    @keyframes flicker {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .warning {
+      border: 2px solid red;
+      padding: 20px;
+      margin: 50px auto;
+      width: 60%;
+      background-color: rgba(255, 0, 0, 0.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>⚠️ CẢNH BÁO ⚠️</h1>
+  <div class="warning">
+    <p>Hệ thống của bạn đã bị chiếm quyền kiểm soát.</p>
+    <p>Mọi dữ liệu đang bị mã hóa...</p>
+    <p>Không tắt máy. Đợi chỉ thị tiếp theo.</p>
+  </div>
+</body>
+</html>

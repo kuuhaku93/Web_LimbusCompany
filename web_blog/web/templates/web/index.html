@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>LIMBUS COMPANY</title>
+    <link rel="stylesheet" href="{% static 'web/css/style.css' %}">
+    {% comment %} <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"> {% endcomment %}
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <div class="navbar">
+      <h1>LIMBUS COMPANY</h1>
+      <div>
+        <a href="#">Tìm kiếm</a> | <a href="#">Thông báo</a> | <a href="{% url "profile" %}">Hồ sơ</a>
+      </div>
+    </div>
+    <div class="container">
+      <div class="sidebar-left">
+        <a href="{% url 'index' %}?auth=1">Trang chủ</a>
+        <p>Nhóm</p>
+        <p>Trang</p>
+      </div>
+      <div class="main-content">
+        {% block content %}
+
+        {% endblock %}
+      </div>
+      <div class="sidebar-right">
+        <a href="{% url 'newBlog' %}">Đăng bài</a>
+        <p>Danh sách nhân viên</p>
+        <p>Trò chuyện</p>
+      </div>
+    </div>
+  </body>
+</html>

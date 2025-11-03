@@ -1,0 +1,24 @@
+{% extends 'web/index.html' %}
+{% load static %}
+{% block content %}
+  {% comment %} <div class="post">
+    <h3 class="post-creater">Người đăng: n</h3>
+    <h1 class="post-title">m</h1>
+    <h2 class="post-subtitle">i</h2>
+    <p class="post-content">
+      ""</p><script>
+         window.onload = function () {
+           alert('Chào mừng bạn đến với trang web!')
+         }
+       </script><p>""
+    </p>
+  </div> {% endcomment %}
+  {% for blog in Blogs %}
+    <div class="post">
+      <h3 class="post-creater">Người đăng: {{ blog.CreaterID.Name }}</h3>
+      <h1 class="post-title">{{ blog.Title }}</h1>
+      <h2 class="post-subtitle">{{ blog.Caption }}</h2>
+      <p class="post-content">{{ blog.Content|safe }}</p>
+    </div>
+  {% endfor %}
+{% endblock %}

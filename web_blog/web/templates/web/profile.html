@@ -1,0 +1,42 @@
+{% extends 'web/index.html' %}
+{% load static %}
+{% block content %}
+    <div class="profile-container">
+    <h2>Hồ sơ nhân viên</h2>
+
+    <div class="profile-item">
+      <label>Mã số nhân viên:</label>
+      <span>{{User.id}}</span>
+    </div>
+
+    <div class="profile-item">
+      <label>Tên đăng nhập:</label>
+      <span>{{User.UserName}}</span>
+    </div>
+
+    <div class="profile-item">
+      <label>Tên nhân viên:</label>
+      <span>{{User.Name}}</span>
+    </div>
+
+    <div class="profile-item">
+      <label>Email:</label>
+      <span>{{User.Email}}</span>
+    </div>
+
+    <div class="profile-item">
+      <label>Ngày sinh:</label>
+      <span>{{User.DateBirth}}</span>
+    </div>
+
+    <div class="profile-item">
+      <label>Địa chỉ:</label>
+      <span>{{User.Address}}</span>
+    </div>
+
+    <div class="profile-item">
+      <label>Số điện thoại:</label>
+      <span>{{User.Phone}}</span>
+    </div>
+  </div>
+{% endblock %}
